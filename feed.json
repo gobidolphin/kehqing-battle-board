@@ -1,39 +1,39 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "news": [
     {
       "region": "us",
-      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-      "body": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
-      "link": "https://www.qbitai.com/2026/12/517395.html",
-      "time": "12/15"
+      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "body": "早4个月的RabbitVis：能拆122层，还省一半钱",
+      "link": "https://www.qbitai.com/2026/12/517585.html",
+      "time": "12/16"
     },
     {
       "region": "us",
-      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-      "body": "真机闭环决策迈入亚秒级",
-      "link": "https://www.qbitai.com/2026/12/517336.html",
-      "time": "12/15"
+      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+      "body": "怎么开的？没准你也能自己搓一个",
+      "link": "https://www.qbitai.com/2026/12/517519.html",
+      "time": "12/16"
     },
     {
       "region": "cn",
-      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-      "body": "商汤SenseNova 6.9 Flash",
-      "link": "https://www.qbitai.com/2026/12/517454.html",
-      "time": "12/15"
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "body": "用上了5年前的芯片",
+      "link": "https://www.qbitai.com/2026/12/517567.html",
+      "time": "12/16"
     },
     {
       "region": "cn",
-      "title": "国产超节点，“旗舰”来了！",
-      "body": "单柜192卡全互连",
-      "link": "https://www.qbitai.com/2026/12/517388.html",
-      "time": "12/15"
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "body": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+      "link": "https://www.qbitai.com/2026/12/517538.html",
+      "time": "12/16"
     }
   ],
   "knowledge": {
-    "title": "TB 技术把关人：别让他成为你的暗礁",
-    "body": "技术把关人（TB）没有购买权，但有否决权。他们关心稳定性、兼容性、合规。方案里提前回答这三个问题，暗礁变助攻。",
-    "takeaway": "给在途商机列一下：对方 TB 是谁？他最可能用什么理由否决？预案是什么？"
+    "title": "UB 使用者：口碑的源头",
+    "body": "真正天天用产品的是 UB。UB 的一句'难用'能杀死续约，一句'离不开'能撬动扩容。交付后持续经营 UB 关系。",
+    "takeaway": "给已交付客户的 UB 做一次使用回访，记录三条真实反馈。"
   },
-  "_ts": 1797362741813
+  "_ts": 1797485953290
 }
