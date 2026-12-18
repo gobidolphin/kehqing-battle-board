@@ -1,39 +1,39 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "news": [
     {
       "region": "us",
-      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
-      "body": "早4个月的RabbitVis：能拆122层，还省一半钱",
-      "link": "https://www.qbitai.com/2026/12/517585.html",
-      "time": "12/16"
-    },
-    {
-      "region": "us",
-      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
-      "body": "怎么开的？没准你也能自己搓一个",
-      "link": "https://www.qbitai.com/2026/12/517519.html",
-      "time": "12/16"
+      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+      "body": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+      "link": "https://www.qbitai.com/2026/12/517765.html",
+      "time": "12/17"
     },
     {
       "region": "cn",
-      "title": "李连杰，已经在用Seedance 2.6了！",
-      "body": "用上了5年前的芯片",
-      "link": "https://www.qbitai.com/2026/12/517567.html",
-      "time": "12/16"
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "body": "跨本体跨任务零样本泛化",
+      "link": "https://www.qbitai.com/2026/12/517829.html",
+      "time": "12/17"
     },
     {
       "region": "cn",
-      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
-      "body": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
-      "link": "https://www.qbitai.com/2026/12/517538.html",
-      "time": "12/16"
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "body": "24小时AI自主科研系统，完全开源",
+      "link": "https://www.qbitai.com/2026/12/517821.html",
+      "time": "12/17"
+    },
+    {
+      "region": "cn",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "body": "国产算力生态迎来新变量",
+      "link": "https://www.qbitai.com/2026/12/517805.html",
+      "time": "12/17"
     }
   ],
   "knowledge": {
-    "title": "UB 使用者：口碑的源头",
-    "body": "真正天天用产品的是 UB。UB 的一句'难用'能杀死续约，一句'离不开'能撬动扩容。交付后持续经营 UB 关系。",
-    "takeaway": "给已交付客户的 UB 做一次使用回访，记录三条真实反馈。"
+    "title": "EB 决策人：只谈价值，不谈功能",
+    "body": "拍板的人不关心参数，关心结果：降多少成本、控多少风险、出什么政绩。对 EB 的汇报一页封顶，只讲钱和风险。",
+    "takeaway": "把方案里所有功能描述翻译成'省钱/控险/政绩'三类价值语言。"
   },
-  "_ts": 1797485953290
+  "_ts": 1797570301382
 }
