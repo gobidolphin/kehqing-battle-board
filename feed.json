@@ -1,39 +1,39 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "news": [
     {
       "region": "us",
-      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-      "body": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-      "link": "https://www.qbitai.com/2026/12/517873.html",
-      "time": "12/18"
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "body": "没拍到的东西，也能被AI猜出来了！",
+      "link": "https://www.qbitai.com/2026/12/518009.html",
+      "time": "12/19"
     },
     {
       "region": "us",
-      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
-      "body": "还是算力的问题",
-      "link": "https://www.qbitai.com/2026/12/517864.html",
-      "time": "12/18"
+      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "body": "编程成本暴降30%",
+      "link": "https://www.qbitai.com/2026/12/517989.html",
+      "time": "12/19"
     },
     {
       "region": "cn",
-      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
-      "body": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
-      "link": "https://www.qbitai.com/2026/12/517984.html",
-      "time": "12/18"
+      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "body": "想成为死前发财的游戏界梵高。",
+      "link": "https://www.qbitai.com/2026/12/518011.html",
+      "time": "12/19"
     },
     {
       "region": "cn",
-      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-      "body": "大Bench理论是对的",
-      "link": "https://www.qbitai.com/2026/12/517972.html",
-      "time": "12/18"
+      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "body": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "link": "https://www.qbitai.com/2026/12/517999.html",
+      "time": "12/19"
     }
   ],
   "knowledge": {
-    "title": "冷电话的 KPI 是'下一个动作'，不是成交",
-    "body": "陌拜电话的成功率本来就低，衡量标准不是成交，而是推进：问到体量、加上微信、约到拜访，三选一就算赢。",
-    "takeaway": "今天每通电话结束问自己：拿到了三个动作里的哪一个？记进 ColdCall 记录。"
+    "title": "复盘比努力更稀缺",
+    "body": "打 50 通电话不复盘，不如打 20 通+逐条复盘。复盘三问：哪句话让客户愿意聊了？哪句话把天聊死了？下次改哪个字？",
+    "takeaway": "本周挑 5 通电话逐句复盘，沉淀 2 条可复用话术进 SOP。"
   },
-  "_ts": 1797656187609
+  "_ts": 1797741966642
 }
