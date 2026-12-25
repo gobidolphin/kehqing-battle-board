@@ -1,39 +1,39 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "news": [
     {
       "region": "us",
-      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
-      "body": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
-      "link": "https://www.qbitai.com/2026/12/518985.html",
-      "time": "12/23"
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "body": "17个Agent，自己把婚结了、娃养了",
+      "link": "https://www.qbitai.com/2026/12/519354.html",
+      "time": "12/25"
     },
     {
       "region": "us",
-      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
-      "body": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
-      "link": "https://www.qbitai.com/2026/12/518952.html",
-      "time": "12/23"
-    },
-    {
-      "region": "cn",
-      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
-      "body": "通用AI的工业化改造",
-      "link": "https://www.qbitai.com/2026/12/519077.html",
+      "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+      "body": "售价20万元一台",
+      "link": "https://www.qbitai.com/2026/12/519293.html",
       "time": "12/24"
     },
     {
       "region": "cn",
-      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-      "body": "从数据基座到统一训练，让具身模型更快跑起来",
-      "link": "https://www.qbitai.com/2026/12/519073.html",
-      "time": "12/23"
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境…",
+      "body": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+      "link": "https://www.qbitai.com/2026/12/519396.html",
+      "time": "12/25"
+    },
+    {
+      "region": "cn",
+      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+      "body": "方言也没问题",
+      "link": "https://www.qbitai.com/2026/12/519374.html",
+      "time": "12/25"
     }
   ],
   "knowledge": {
-    "title": "POC 的胜负在测试标准，不在技术",
-    "body": "POC 启动前先和客户定死验收标准：测什么数据、什么指标、多少算通过。标准不清的 POC，测完只会换来一句'再看看'。",
-    "takeaway": "在手 POC 项目：验收标准是否白纸黑字？没有的话本周补上。"
+    "title": "报价是价值谈判，不是价格让步",
+    "body": "客户压价时，先确认价值是否讲透，再谈价格。降价必须换东西：换更长合约、换案例授权、换首付款比例。",
+    "takeaway": "准备一张'让步交换表'：每档折扣对应要什么交换条件。"
   },
-  "_ts": 1798091650891
+  "_ts": 1798177546045
 }
