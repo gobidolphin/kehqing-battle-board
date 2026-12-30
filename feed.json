@@ -1,6 +1,13 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "news": [
+    {
+      "region": "us",
+      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "body": "OpenAI又把编程门槛打下来了！",
+      "link": "https://www.qbitai.com/2026/12/520014.html",
+      "time": "12/29"
+    },
     {
       "region": "us",
       "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
@@ -9,31 +16,24 @@
       "time": "12/28"
     },
     {
-      "region": "us",
-      "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
-      "body": "6天时间，从弱BSD干到强BSD",
-      "link": "https://www.qbitai.com/2026/12/519877.html",
-      "time": "12/28"
+      "region": "cn",
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "body": "国产算力快速适配",
+      "link": "https://www.qbitai.com/2026/12/520025.html",
+      "time": "12/29"
     },
     {
       "region": "cn",
-      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现…",
-      "body": "成本节省率最高达66.5%",
-      "link": "https://www.qbitai.com/2026/12/519915.html",
-      "time": "12/28"
-    },
-    {
-      "region": "cn",
-      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
-      "body": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
-      "link": "https://www.qbitai.com/2026/12/519897.html",
-      "time": "12/28"
+      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放…",
+      "body": "教机器人新本领，只需三步",
+      "link": "https://www.qbitai.com/2026/12/519999.html",
+      "time": "12/29"
     }
   ],
   "knowledge": {
-    "title": "影响力六原则之互惠：先给，再要",
-    "body": "人对'欠人情'极度敏感。销售中的互惠不是送礼，而是先提供有价值的帮助：一份行业报告、一次免费诊断、一个有用的引荐。",
-    "takeaway": "本周给目标客户各送一份'与他业务相关'的资料，只给不求，下周再约。"
+    "title": "影响力六原则之社会认同：同行案例是最硬的通货",
+    "body": "客户在不确定时会看别人怎么做。同规模、同行业、同场景的成功案例，比十页产品 PPT 更有说服力。",
+    "takeaway": "整理 3 个与你目标客户同行业的落地案例，做成一页纸，拜访时先讲案例再讲产品。"
   },
-  "_ts": 1798527373305
+  "_ts": 1798610408176
 }
