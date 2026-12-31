@@ -1,39 +1,39 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "news": [
     {
       "region": "us",
-      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
-      "body": "OpenAI又把编程门槛打下来了！",
-      "link": "https://www.qbitai.com/2026/12/520014.html",
-      "time": "12/29"
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "body": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "link": "https://www.qbitai.com/2026/12/520277.html",
+      "time": "12/31"
     },
     {
       "region": "us",
-      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
-      "body": "巨头集体拉闸",
-      "link": "https://www.qbitai.com/2026/12/519945.html",
-      "time": "12/28"
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "body": "鸡蛋大小，5毫米精度，30米测距不衰减",
+      "link": "https://www.qbitai.com/2026/12/520243.html",
+      "time": "12/30"
     },
     {
       "region": "cn",
-      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
-      "body": "国产算力快速适配",
-      "link": "https://www.qbitai.com/2026/12/520025.html",
-      "time": "12/29"
+      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落…",
+      "body": "让前沿模型真正服务于生产",
+      "link": "https://www.qbitai.com/2026/12/520260.html",
+      "time": "12/31"
     },
     {
       "region": "cn",
-      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放…",
-      "body": "教机器人新本领，只需三步",
-      "link": "https://www.qbitai.com/2026/12/519999.html",
-      "time": "12/29"
+      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "body": "10余款新品齐发，开发者突破100万",
+      "link": "https://www.qbitai.com/2026/12/520127.html",
+      "time": "12/30"
     }
   ],
   "knowledge": {
-    "title": "影响力六原则之社会认同：同行案例是最硬的通货",
-    "body": "客户在不确定时会看别人怎么做。同规模、同行业、同场景的成功案例，比十页产品 PPT 更有说服力。",
-    "takeaway": "整理 3 个与你目标客户同行业的落地案例，做成一页纸，拜访时先讲案例再讲产品。"
+    "title": "被拒绝是信号，不是终点",
+    "body": "客户说'不需要'往往意味着：没听懂价值、时机不对、或找错了人。拒绝里藏着信息——问一句'主要卡在哪'，比换下一个客户更值钱。",
+    "takeaway": "复盘最近 3 次被拒：分别卡在价值、时机还是人？各写一条下次的应对话术。"
   },
-  "_ts": 1798610408176
+  "_ts": 1798696902432
 }
